@@ -1,0 +1,94 @@
+Enhance my existing React + Node.js portfolio project with SEO optimization and real-time visitor analytics.
+
+⚠️ IMPORTANT
+- Do NOT break or remove any existing features
+- Keep bilingual support (EN / FR)
+- Keep dark / light mode
+- Keep TypeScript everywhere
+- Production-ready only
+
+────────────────────────────────
+1️⃣ SEO METADATA (CRITICAL)
+────────────────────────────────
+
+Add full SEO metadata support for ALL public pages.
+
+Frontend requirements:
+- Use React Helmet (or equivalent) for dynamic SEO
+- Each page MUST have:
+  - <title>
+  - meta description
+  - meta keywords
+  - canonical URL
+  - Open Graph tags (og:title, og:description, og:type, og:url)
+  - Twitter card tags
+
+SEO content rules:
+- Support BOTH languages (EN / FR)
+- Automatically switch metadata when language changes
+- Default language fallback if not detected
+
+Add:
+- sitemap.xml (auto-generated)
+- robots.txt
+- favicon support
+- Proper semantic HTML (header, main, section, article, footer)
+
+SEO defaults example:
+- Title: "Ilias Anouar | Full Stack Developer & Web Automation Expert"
+- Description: "Full Stack Developer specializing in React, Node.js, TypeScript and browser automation with Puppeteer, Playwright and Selenium."
+
+────────────────────────────────
+2️⃣ REAL-TIME VISITOR ANALYTICS
+────────────────────────────────
+
+Implement REAL analytics (not mock data).
+
+Backend:
+- Track:
+  - Page views
+  - Unique visitors
+  - Visitor country (via IP geolocation)
+  - Device type (mobile / desktop)
+  - Referrer
+- Store analytics in PostgreSQL
+- Create a proper analytics table schema
+- Respect privacy (NO cookies, NO personal data)
+
+Frontend (Admin Dashboard):
+- Add a new "Analytics" section
+- Display:
+  - Total visits
+  - Unique visitors
+  - Visits per day (last 30 days)
+  - Top visited pages
+  - Top countries
+- Use charts (Recharts or similar)
+- Real-time updates (polling or WebSocket)
+
+Security:
+- Analytics dashboard must be ADMIN ONLY
+- API routes protected
+
+────────────────────────────────
+3️⃣ PERFORMANCE & BEST PRACTICES
+────────────────────────────────
+
+- Lazy load analytics components
+- Avoid SEO metadata duplication
+- Use proper caching for analytics endpoints
+- Ensure Lighthouse SEO score ≥ 90
+
+────────────────────────────────
+4️⃣ FINAL CHECKLIST
+────────────────────────────────
+
+Confirm at the end:
+- SEO tags working correctly
+- Language-based metadata works
+- Analytics data is real and stored
+- Admin dashboard displays live data
+- No console errors
+- App still fully functional
+
+DO NOT ask questions — implement directly.
