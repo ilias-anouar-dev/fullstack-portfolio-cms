@@ -3,6 +3,7 @@ import { queryClient } from "./lib/queryClient";
 import { QueryClientProvider } from "@tanstack/react-query";
 import { Toaster } from "@/components/ui/toaster";
 import { LanguageProvider } from "@/hooks/use-language";
+import { SpeedInsights } from "@vercel/speed-insights/react";
 import Home from "@/pages/Home";
 import NotFound from "@/pages/not-found";
 import AdminLogin from "@/pages/admin/Login";
@@ -25,6 +26,7 @@ function App() {
       <LanguageProvider>
         <Router />
         <Toaster />
+        <SpeedInsights />
       </LanguageProvider>
     </QueryClientProvider>
   );
