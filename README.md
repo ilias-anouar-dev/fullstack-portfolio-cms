@@ -47,9 +47,7 @@ A high-performance, bilingual (English/French) professional portfolio for a Full
 
 ## Admin Dashboard
 
-Access the admin dashboard at `/admin/login`. Default credentials (if seeded):
-- **Username:** `admin`
-- **Password:** `ilan2001`
+Access the admin dashboard at `/admin/login`.
 
 The dashboard allows managing:
 - **Projects:** Create, edit, and delete portfolio projects.
